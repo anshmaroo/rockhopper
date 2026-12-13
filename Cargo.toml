@@ -1,0 +1,7 @@
+[package]
+name = "rockhopper"
+version = "0.1.0"
+edition = "2024"
+description = "A prototype timing model that times each instruction once, in program order"
+
+[dependencies]

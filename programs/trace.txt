@@ -1,0 +1,9 @@
+# The program from the worked trace (Part 4 of cpu-timing-notes.md), with the load miss
+# replaced by a 10-cycle divide. First register is the destination; the rest are sources.
+div r1, r10
+add r2, r1
+add r3, r11
+add r4, r3, r3
+add r5, r12
+add r6, r13
+add r7, r4, r5
